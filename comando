@@ -1,0 +1,13 @@
+<?php
+    $respuestas = array(
+        "https://www.twitch.tv/kalenpo75/clip/SoftBadCroissantNotATK-670peCSwodPoOs5T",
+        "https://www.twitch.tv/kalenpo75/clip/SassyTolerantCookiePunchTrees-PvDqsXXabFVgVo9H?filter=clips&range=30d&sort=time",
+        "https://www.twitch.tv/kalenpo75/clip/CourteousSpinelessSkunkStinkyCheese-v81n1VBnVm0yomRn",
+        "https://www.twitch.tv/kalenpo75/clip/CulturedJazzyCakeRalpherZ-lwUlM_s89zKSQrwg",
+        "https://www.twitch.tv/kalenpo75/clip/OptimisticAmazingCroissantBleedPurple-1ZfbMeyxJuxE1bCe",
+        "https://www.twitch.tv/kalenpo75/clip/EsteemedScrumptiousWaspHotPokket-2WOwV2Wl4mdaqIrW",
+        "https://www.twitch.tv/kalenpo75/clip/CuteCharmingMacaroniTwitchRaid-ke4ghwKtaWYyRDi2"
+        );
+    $random = array_rand($respuestas);
+    echo $respuestas[$random];
+    ?>
